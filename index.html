@@ -3,86 +3,249 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EJEZ - Impresiones 3D</title>
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Diseño e impresión 3D a medida desde Baños, Tungurahua. Figuras, piezas, repuestos, accesorios personalizados y proyectos especiales con envíos nacionales.">
+  <title>EJEZ 3D Maker | Diseño e impresión 3D a medida</title>
+  <link rel="icon" type="image/jpeg" href="Imagenes/Logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="Imagenes/Figuras/Figura_1.jpeg" fetchpriority="high">
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="#" aria-label="EJEZ - Inicio">EJEZ</a>
-      <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#productos">Productos</a></li>
-        <li><a href="#nosotros">Nosotros</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="EJEZ 3D Maker, ir al inicio">
+        <img src="Imagenes/Logo.jpeg" alt="EJEZ" width="1536" height="1024" translate="no">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-caption" translate="no">3D Maker</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <p class="location-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+          <span>Baños, Tungurahua <span class="location-separator">·</span> Envíos nacionales</span>
+        </p>
+        <!-- TODO antes de publicar: reemplaza 5939XXXXXXXX por el número real, solo dígitos y con código de país. -->
+        <a class="button button--small header-quote" href="https://wa.me/5939XXXXXXXX?text=Hola%2C%20EJEZ.%20Quiero%20cotizar%20un%20proyecto%20de%20impresi%C3%B3n%203D." target="_blank" rel="noopener noreferrer">
+          <span>Cotizar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 11.8a8.2 8.2 0 0 1-12.2 7.1L4 20l1.2-4A8.2 8.2 0 1 1 20.4 11.8Z"/><path d="M9 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.3 1.7 2.2 2.2.2.1.4.1.6-.1l.6-.5c.2-.2.4-.2.6-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.5.3-1.1.4-1.7.3-1.2-.2-2.7-1-4.1-2.3-1.3-1.3-2.1-2.9-2.3-4.1-.1-.6 0-1.2.3-1.7Z"/></svg>
+        </a>
+      </div>
+
+      <details class="mobile-menu">
+        <summary aria-label="Abrir o cerrar menú de navegación">
+          <span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+        </summary>
+        <nav class="mobile-nav" aria-label="Navegación móvil">
+          <a href="#servicios">Servicios</a>
+          <a href="#trabajos">Trabajos</a>
+          <a href="#proceso">Proceso</a>
+          <a href="#contacto">Contacto</a>
+          <p>Baños, Tungurahua · Envíos nacionales</p>
+        </nav>
+      </details>
+    </div>
   </header>
 
-  <main>
-    <section id="inicio">
-      <h1>Diseños personalizados impresos en 3D</h1>
-      <p>Convertimos tus ideas en objetos reales con calidad, precisión y creatividad.</p>
-      <a href="#productos">Ver productos</a>
-      <a href="#contacto">Solicitar presupuesto</a>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule" aria-hidden="true"></span> Diseño e impresión 3D</p>
+          <h1 id="hero-title">De tu idea a una pieza <span>hecha a medida.</span></h1>
+          <p class="hero-description">Diseñamos desde cero y fabricamos figuras, repuestos, accesorios y proyectos personalizados, acompañándote en cada paso.</p>
+          <div class="hero-actions">
+            <!-- Reemplaza 5939XXXXXXXX en este enlace antes de publicar. -->
+            <a class="button button--primary" href="https://wa.me/5939XXXXXXXX?text=Hola%2C%20EJEZ.%20Quiero%20cotizar%20un%20proyecto%20de%20impresi%C3%B3n%203D.%20Puedo%20enviar%20una%20idea%2C%20foto%20o%20boceto." target="_blank" rel="noopener noreferrer">
+              <span>Cotizar por WhatsApp</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 11.8a8.2 8.2 0 0 1-12.2 7.1L4 20l1.2-4A8.2 8.2 0 1 1 20.4 11.8Z"/><path d="M9 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.3 1.7 2.2 2.2.2.1.4.1.6-.1l.6-.5c.2-.2.4-.2.6-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.5.3-1.1.4-1.7.3-1.2-.2-2.7-1-4.1-2.3-1.3-1.3-2.1-2.9-2.3-4.1-.1-.6 0-1.2.3-1.7Z"/></svg>
+            </a>
+            <a class="text-link text-link--light" href="#trabajos">Explorar trabajos <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note">Cuéntanos tu idea, envíanos una foto o un boceto.</p>
+        </div>
+
+        <figure class="hero-image">
+          <img src="Imagenes/Figuras/Figura_1.jpeg" alt="Dos figuras personalizadas impresas en 3D, fotografiadas frente a un fondo rojo" width="960" height="1280" fetchpriority="high" decoding="async">
+          <figcaption>Una idea puede tomar muchas formas.</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section id="servicios">
-      <h2>Nuestros servicios</h2>
-      <article>
-        <h3>Diseño personalizado</h3>
-        <p>Creamos diseños adaptados a tus necesidades y preferencias.</p>
-      </article>
-      <article>
-        <h3>Impresión 3D</h3>
-        <p>Fabricamos piezas funcionales y decorativas con acabados profesionales.</p>
-      </article>
-      <article>
-        <h3>Prototipado</h3>
-        <p>Desarrollamos prototipos rápidos para proyectos personales y comerciales.</p>
-      </article>
+    <section class="services section-light" id="servicios" aria-labelledby="services-title">
+      <div class="section-shell">
+        <div class="section-heading section-heading--split">
+          <div>
+            <p class="eyebrow eyebrow--dark">Lo hacemos contigo</p>
+            <h2 id="services-title">Ideas distintas.<br><span>Una solución a medida.</span></h2>
+          </div>
+          <p class="section-intro">Desde un detalle para regalar hasta una pieza para un proyecto académico o industrial, empezamos por entender qué necesitas.</p>
+        </div>
+
+        <div class="service-list">
+          <article class="service-item">
+            <span class="service-number">01</span>
+            <div><h3>Diseño e impresión 3D</h3><p>Modelado desde cero a partir de tu idea, foto, referencia o boceto.</p></div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-item">
+            <span class="service-number">02</span>
+            <div><h3>Piezas y repuestos</h3><p>Soluciones personalizadas para proyectos funcionales, académicos, industriales y automotrices, sujetas a revisión de cada caso.</p></div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-item">
+            <span class="service-number">03</span>
+            <div><h3>Accesorios personalizados</h3><p>Llaveros, señalética y objetos con identidad propia para personas y negocios.</p></div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-item">
+            <span class="service-number">04</span>
+            <div><h3>Detalles y regalos</h3><p>Figuras, recuerdos de mascotas y piezas especiales hechas para sorprender.</p></div>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+        </div>
+
+        <div class="material-note" id="materiales">
+          <span class="material-mark" aria-hidden="true">3D</span>
+          <p><strong>PLA y PETG</strong><span>Materiales de calidad y asesoría para elegir la opción adecuada para cada proyecto.</span></p>
+        </div>
+      </div>
     </section>
 
-    <section id="productos">
-      <h2>Productos destacados</h2>
-      <article>
-        <h3>Organizadores</h3>
-        <p>Soluciones prácticas para mantener tus espacios ordenados.</p>
-      </article>
-      <article>
-        <h3>Figuras</h3>
-        <p>Figuras decorativas y coleccionables personalizadas.</p>
-      </article>
-      <article>
-        <h3>Repuestos</h3>
-        <p>Piezas a medida para reparar o mejorar tus dispositivos.</p>
-      </article>
+    <section class="work-section" id="trabajos" aria-labelledby="work-title">
+      <div class="section-shell">
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow">Hecho en EJEZ</p>
+            <h2 id="work-title">Colección de estudio</h2>
+          </div>
+          <a class="text-link text-link--light" href="https://www.instagram.com/eje.z.3dmaker/" target="_blank" rel="noopener noreferrer">Ver más en Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="work-grid">
+          <figure class="work-card work-card--feature">
+            <img src="Imagenes/Figuras/Figura_6.jpeg" alt="Figura 3D personalizada de un perro con base y placa con su nombre" width="960" height="1280" loading="lazy" decoding="async">
+            <figcaption><span>Recuerdos personalizados</span><strong>Un retrato que se queda contigo</strong></figcaption>
+          </figure>
+          <figure class="work-card">
+            <img src="Imagenes/Figuras/Figura_3.jpeg" alt="Figura decorativa de Papá Noel impresa en varios colores" width="960" height="1280" loading="lazy" decoding="async">
+            <figcaption><span>Detalles y regalos</span><strong>Piezas con personalidad</strong></figcaption>
+          </figure>
+          <figure class="work-card">
+            <img src="Imagenes/Llaveros/Llavero_1.jpeg" alt="Llavero personalizado con nombre y marca en piezas negras y blancas" width="960" height="1280" loading="lazy" decoding="async">
+            <figcaption><span>Accesorios</span><strong>Tu marca, en cada detalle</strong></figcaption>
+          </figure>
+          <figure class="work-card">
+            <img src="Imagenes/Figuras/Figura_9.jpeg" alt="Figura 3D realista de una mascota junto a un llavero con su retrato" width="960" height="1280" loading="lazy" decoding="async">
+            <figcaption><span>Diseño a medida</span><strong>Del recuerdo al objeto</strong></figcaption>
+          </figure>
+          <figure class="work-card">
+            <img src="Imagenes/Negocios/Negocio_1.jpeg" alt="Exhibidor decorativo personalizado para una marca de café" width="1600" height="1280" loading="lazy" decoding="async">
+            <figcaption><span>Soluciones para negocios</span><strong>Objetos que llaman la atención</strong></figcaption>
+          </figure>
+          <figure class="work-card work-card--wide">
+            <img src="Imagenes/QR/QR_3.jpeg" alt="Letrero personalizado para hospedaje con códigos QR y detalles en relieve" width="1200" height="1600" loading="lazy" decoding="async">
+            <figcaption><span>Señalética QR y NFC</span><strong>Información útil, hecha pieza</strong></figcaption>
+          </figure>
+          <figure class="work-card">
+            <img src="Imagenes/Llaveros/Llavero_3.jpeg" alt="Dos llaveros impresos en 3D con forma de cámara fotográfica" width="960" height="1280" loading="lazy" decoding="async">
+            <figcaption><span>Accesorios personalizados</span><strong>Pequeños objetos, grandes ideas</strong></figcaption>
+          </figure>
+          <figure class="work-card">
+            <img src="Imagenes/Figuras/Figura_11.jpeg" alt="Figura personalizada de un perro schnauzer con placa de nombre" width="960" height="1280" loading="lazy" decoding="async">
+            <figcaption><span>Retratos de mascotas</span><strong>Un detalle hecho para durar</strong></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">Cada proyecto es diferente. La forma, el material y el tiempo se definen según lo que necesites.</p>
+      </div>
     </section>
 
-    <section id="nosotros">
-      <h2>Sobre nosotros</h2>
-      <p>En EJEZ nos apasiona la impresión 3D y la transformación de ideas en productos tangibles.</p>
+    <section class="process-section section-light" id="proceso" aria-labelledby="process-title">
+      <div class="section-shell">
+        <div class="section-heading section-heading--split">
+          <div><p class="eyebrow eyebrow--dark">De la idea a la entrega</p><h2 id="process-title">Un proceso claro,<br><span>contigo en cada paso.</span></h2></div>
+          <p class="section-intro">No necesitas tener un archivo 3D. Te asesoramos desde la primera conversación hasta después de recibir tu pieza.</p>
+        </div>
+
+        <ol class="process-list">
+          <li><span class="process-number">01</span><div><h3>Cuéntanos tu idea</h3><p>Envíanos una descripción, foto o boceto, junto con el uso y tamaño aproximado.</p></div></li>
+          <li><span class="process-number">02</span><div><h3>Revisamos y cotizamos</h3><p>Analizamos el proyecto contigo y te compartimos una cotización antes de comenzar.</p></div></li>
+          <li><span class="process-number">03</span><div><h3>Confirmas el pedido</h3><p>Para iniciar se realiza un anticipo del 50 % del valor total.</p></div></li>
+          <li><span class="process-number">04</span><div><h3>Diseñamos y fabricamos</h3><p>Te acompañamos en el diseño y la producción. El plazo estimado es de 7 a 12 días, según la complejidad.</p></div></li>
+          <li><span class="process-number">05</span><div><h3>Entregamos y seguimos contigo</h3><p>Coordinamos la entrega y brindamos asistencia posterior si surge alguna novedad.</p></div></li>
+        </ol>
+        <p class="process-footnote">La cotización confirma el alcance, el plazo y las condiciones de envío de cada pedido.</p>
+      </div>
     </section>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <form action="#" method="post">
-        <label for="nombre">Nombre</label>
-        <input type="text" id="nombre" name="nombre" required>
+    <section class="faq-section section-light" id="preguntas" aria-labelledby="faq-title">
+      <div class="section-shell faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow eyebrow--dark">Antes de cotizar</p>
+          <h2 id="faq-title">Preguntas<br><span>frecuentes.</span></h2>
+          <p>Si tu proyecto tiene otros detalles, cuéntanos y lo revisamos contigo.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary><span>¿Puedo pedir un diseño desde cero?</span><span class="faq-symbol" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Sí. Cuéntanos qué necesitas y te asesoramos desde la idea, foto o boceto hasta el diseño y la impresión.</p></div>
+          </details>
+          <details>
+            <summary><span>¿Qué necesito enviar para cotizar?</span><span class="faq-symbol" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Una descripción, foto o boceto. Si puedes, agrega el uso, el tamaño aproximado, la cantidad y el destino del pedido.</p></div>
+          </details>
+          <details>
+            <summary><span>¿Qué materiales utilizan?</span><span class="faq-symbol" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Trabajamos con PLA y PETG. Te orientamos para elegir el material de acuerdo con las necesidades de tu proyecto.</p></div>
+          </details>
+          <details>
+            <summary><span>¿Cómo se confirma el pedido y cuánto tarda?</span><span class="faq-symbol" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Después de recibir la cotización, confirmas el pedido con un anticipo del 50 %. El plazo estimado de entrega es de 7 a 12 días, según la complejidad; el plazo final se conversa al cotizar.</p></div>
+          </details>
+          <details>
+            <summary><span>¿Realizan envíos nacionales?</span><span class="faq-symbol" aria-hidden="true">+</span></summary>
+            <div class="faq-answer"><p>Sí. EJEZ está en Baños, Tungurahua, y realiza envíos nacionales. El método, costo y plazo se confirman para cada destino.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
 
-        <label for="email">Correo electrónico</label>
-        <input type="email" id="email" name="email" required>
-
-        <label for="mensaje">Mensaje</label>
-        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
-
-        <button type="submit">Enviar</button>
-      </form>
+    <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="section-shell contact-layout">
+        <div>
+          <p class="eyebrow">¿Lo imaginamos juntos?</p>
+          <h2 id="contact-title">Tu próximo proyecto<br><span>empieza con un mensaje.</span></h2>
+          <p class="contact-copy">Escríbenos por WhatsApp y comparte tu idea, una foto o un boceto. Nosotros te ayudamos con el siguiente paso.</p>
+        </div>
+        <div class="contact-actions">
+          <!-- Reemplaza 5939XXXXXXXX por el número real de EJEZ antes de publicar. -->
+          <a class="button button--primary" href="https://wa.me/5939XXXXXXXX?text=Hola%2C%20EJEZ.%20Quiero%20cotizar%20un%20proyecto%20de%20impresi%C3%B3n%203D.%20Puedo%20enviar%20una%20idea%2C%20foto%20o%20boceto." target="_blank" rel="noopener noreferrer">
+            <span>Cotizar por WhatsApp</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 11.8a8.2 8.2 0 0 1-12.2 7.1L4 20l1.2-4A8.2 8.2 0 1 1 20.4 11.8Z"/><path d="M9 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.3 1.7 2.2 2.2.2.1.4.1.6-.1l.6-.5c.2-.2.4-.2.6-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.5.3-1.1.4-1.7.3-1.2-.2-2.7-1-4.1-2.3-1.3-1.3-2.1-2.9-2.3-4.1-.1-.6 0-1.2.3-1.7Z"/></svg>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/eje.z.3dmaker/" target="_blank" rel="noopener noreferrer">También estamos en Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 EJEZ - Impresiones 3D. Todos los derechos reservados.</p>
+  <footer class="site-footer">
+    <div class="section-shell footer-inner">
+      <a class="footer-brand" href="#inicio" translate="no">EJEZ <span>3D Maker</span></a>
+      <p>Diseño e impresión 3D · Baños, Tungurahua · Envíos nacionales</p>
+      <p class="copyright">© 2026 EJEZ 3D Maker</p>
+    </div>
   </footer>
 </body>
 </html>
