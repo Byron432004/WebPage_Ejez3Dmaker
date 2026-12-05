@@ -9,13 +9,13 @@ if (galleryControls && galleryGrid && galleryStatus && galleryMore) {
   const projectCards = [...galleryGrid.querySelectorAll("[data-category]")];
   const validCategories = new Set(filterButtons.map((button) => button.dataset.filter));
   const categoryNames = {
-    featured: "colección de estudio",
+    featured: "trabajos",
     figuras: "figuras",
     accesorios: "accesorios",
     negocios: "proyectos para negocios",
     qr: "señalética QR y NFC",
   };
-  const pageSize = 6;
+  const pageSize = 3;
   let currentCategory = "featured";
   let expanded = false;
 
@@ -36,9 +36,9 @@ if (galleryControls && galleryGrid && galleryStatus && galleryMore) {
   };
 
   const renderGallery = (animate = false) => {
-    const matching = projectCards.filter((card) => currentCategory === "featured"
-      ? card.hasAttribute("data-featured")
-      : card.dataset.category === currentCategory);
+    const matching = currentCategory === "featured"
+      ? projectCards
+      : projectCards.filter((card) => card.dataset.category === currentCategory);
     const visible = expanded ? matching : matching.slice(0, pageSize);
 
     projectCards.forEach((card) => { card.hidden = !visible.includes(card); });
@@ -50,7 +50,7 @@ if (galleryControls && galleryGrid && galleryStatus && galleryMore) {
 
     galleryMore.hidden = matching.length <= pageSize;
     galleryMore.setAttribute("aria-expanded", String(expanded));
-    galleryMore.querySelector("[data-more-label]").textContent = expanded ? "Mostrar menos trabajos" : "Mostrar más trabajos";
+    galleryMore.querySelector("[data-more-label]").textContent = expanded ? "Ver menos trabajos" : "Ver más trabajos";
     galleryMore.querySelector("[data-more-icon]").textContent = expanded ? "↑" : "↓";
     galleryStatus.textContent = `Se muestran ${visible.length} de ${matching.length} trabajos de ${categoryNames[currentCategory]}.`;
     if (animate) animateVisibleCards(visible);
